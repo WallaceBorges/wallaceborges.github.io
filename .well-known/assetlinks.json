@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "br.com.vendedor.app",
+      "sha256_cert_fingerprints": [
+        "D6:69:D8:6F:7E:8B:F6:B3:AE:AA:F3:78:46:AD:D7:50:3E:DA:DA:FB:25:A3:46:42:E1:EC:43:3C:C7:05:13:4B"
+      ]
+    }
+  }
+]
